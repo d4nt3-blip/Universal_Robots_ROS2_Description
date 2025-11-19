@@ -1,0 +1,11 @@
+include README.md
+include LICENSE
+include package.xml
+
+recursive-include launch *
+recursive-include config *
+recursive-include meshes *
+recursive-include urdf *
+recursive-include rviz *
+recursive-include test *
+recursive-include doc *
